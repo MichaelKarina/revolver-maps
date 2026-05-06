@@ -1,0 +1,56 @@
+export interface Location {
+  name: string;
+  lat: number;
+  lng: number;
+  count: number;
+  code: string; // ISO 3166-1 alpha-2 (lowercase)
+}
+
+export const locations: Location[] = [
+  { name: "Saratov", lat: 51.5331, lng: 46.0342, count: 120, code: "ru" },
+  { name: "Peloponnisos", lat: 37.5079, lng: 22.3735, count: 80, code: "gr" },
+  { name: "Argos", lat: 37.6333, lng: 22.7333, count: 40, code: "gr" },
+  { name: "New York", lat: 40.7128, lng: -74.006, count: 220, code: "us" },
+  { name: "Los Angeles", lat: 34.0522, lng: -118.2437, count: 180, code: "us" },
+  { name: "London", lat: 51.5074, lng: -0.1278, count: 200, code: "gb" },
+  { name: "Paris", lat: 48.8566, lng: 2.3522, count: 160, code: "fr" },
+  { name: "Berlin", lat: 52.52, lng: 13.405, count: 140, code: "de" },
+  { name: "Madrid", lat: 40.4168, lng: -3.7038, count: 110, code: "es" },
+  { name: "Rome", lat: 41.9028, lng: 12.4964, count: 130, code: "it" },
+  { name: "Moscow", lat: 55.7558, lng: 37.6173, count: 170, code: "ru" },
+  { name: "Istanbul", lat: 41.0082, lng: 28.9784, count: 150, code: "tr" },
+  { name: "Cairo", lat: 30.0444, lng: 31.2357, count: 90, code: "eg" },
+  { name: "Lagos", lat: 6.5244, lng: 3.3792, count: 70, code: "ng" },
+  { name: "Cape Town", lat: -33.9249, lng: 18.4241, count: 60, code: "za" },
+  { name: "Mumbai", lat: 19.076, lng: 72.8777, count: 210, code: "in" },
+  { name: "Delhi", lat: 28.6139, lng: 77.209, count: 195, code: "in" },
+  { name: "Bangkok", lat: 13.7563, lng: 100.5018, count: 120, code: "th" },
+  { name: "Singapore", lat: 1.3521, lng: 103.8198, count: 145, code: "sg" },
+  { name: "Tokyo", lat: 35.6762, lng: 139.6503, count: 230, code: "jp" },
+  { name: "Seoul", lat: 37.5665, lng: 126.978, count: 180, code: "kr" },
+  { name: "Beijing", lat: 39.9042, lng: 116.4074, count: 200, code: "cn" },
+  { name: "Shanghai", lat: 31.2304, lng: 121.4737, count: 215, code: "cn" },
+  { name: "Sydney", lat: -33.8688, lng: 151.2093, count: 130, code: "au" },
+  { name: "Melbourne", lat: -37.8136, lng: 144.9631, count: 100, code: "au" },
+  { name: "São Paulo", lat: -23.5505, lng: -46.6333, count: 175, code: "br" },
+  { name: "Rio de Janeiro", lat: -22.9068, lng: -43.1729, count: 140, code: "br" },
+  { name: "Buenos Aires", lat: -34.6037, lng: -58.3816, count: 120, code: "ar" },
+  { name: "Mexico City", lat: 19.4326, lng: -99.1332, count: 165, code: "mx" },
+  { name: "Toronto", lat: 43.6532, lng: -79.3832, count: 130, code: "ca" },
+  { name: "Vancouver", lat: 49.2827, lng: -123.1207, count: 95, code: "ca" },
+  { name: "Dubai", lat: 25.2048, lng: 55.2708, count: 140, code: "ae" },
+  { name: "Tehran", lat: 35.6892, lng: 51.389, count: 85, code: "ir" },
+  { name: "Jakarta", lat: -6.2088, lng: 106.8456, count: 130, code: "id" },
+  { name: "Manila", lat: 14.5995, lng: 120.9842, count: 110, code: "ph" },
+  { name: "Kiev", lat: 50.4501, lng: 30.5234, count: 90, code: "ua" },
+  { name: "Warsaw", lat: 52.2297, lng: 21.0122, count: 75, code: "pl" },
+  { name: "Stockholm", lat: 59.3293, lng: 18.0686, count: 80, code: "se" },
+  { name: "Oslo", lat: 59.9139, lng: 10.7522, count: 65, code: "no" },
+  { name: "Helsinki", lat: 60.1699, lng: 24.9384, count: 60, code: "fi" },
+  { name: "Amsterdam", lat: 52.3676, lng: 4.9041, count: 110, code: "nl" },
+  { name: "Lisbon", lat: 38.7223, lng: -9.1393, count: 70, code: "pt" },
+  { name: "Athens", lat: 37.9838, lng: 23.7275, count: 95, code: "gr" },
+  { name: "Nairobi", lat: -1.2921, lng: 36.8219, count: 50, code: "ke" },
+  { name: "Karachi", lat: 24.8607, lng: 67.0011, count: 130, code: "pk" },
+  { name: "Hanoi", lat: 21.0285, lng: 105.8542, count: 85, code: "vn" },
+];
